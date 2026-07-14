@@ -1,0 +1,17 @@
+{
+  "name": "pubg-opgg-stats",
+  "version": "1.0.0",
+  "description": "Scrape and analyze a PUBG player's op.gg match history to rank teammates by win rate, average placement, kills, and damage. Browser-less; Python stdlib only.",
+  "author": {
+    "name": "jongmyungha"
+  },
+  "keywords": [
+    "pubg",
+    "op.gg",
+    "opgg",
+    "stats",
+    "teammates",
+    "gaming"
+  ],
+  "license": "MIT"
+}

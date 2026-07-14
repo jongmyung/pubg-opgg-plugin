@@ -1,0 +1,19 @@
+{
+  "name": "pubg-opgg-marketplace",
+  "owner": {
+    "name": "jongmyungha"
+  },
+  "metadata": {
+    "description": "Marketplace hosting the pubg-opgg-stats plugin for PUBG op.gg match analysis.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "pubg-opgg-stats",
+      "source": "./plugins/pubg-opgg-stats",
+      "description": "Analyze a PUBG player's op.gg match history and rank their teammates by win rate, average placement, kills, and damage. Browser-less; runs anywhere Python 3.8+ is available.",
+      "version": "1.0.0",
+      "strict": true
+    }
+  ]
+}
