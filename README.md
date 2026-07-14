@@ -12,11 +12,9 @@ average placement, kills, and damage.
 From within Claude Code:
 
 ```bash
-/plugin marketplace add <owner>/<repo>
+/plugin marketplace add jongmyung/pubg-opgg-plugin
 /plugin install pubg-opgg-stats@pubg-opgg-marketplace
 ```
-
-Replace `<owner>/<repo>` with the GitHub repo you push this to.
 
 Update later with:
 
