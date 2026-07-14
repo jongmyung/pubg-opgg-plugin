@@ -1,0 +1,35 @@
+<svg viewBox="0 0 720 470" xmlns="http://www.w3.org/2000/svg" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <rect width="720" height="470" rx="10" fill="#0d1117"/>
+  <rect width="720" height="34" rx="10" fill="#161b22"/>
+  <rect y="24" width="720" height="10" fill="#161b22"/>
+  <circle cx="20" cy="17" r="6" fill="#ff5f56"/>
+  <circle cx="40" cy="17" r="6" fill="#ffbd2e"/>
+  <circle cx="60" cy="17" r="6" fill="#27c93f"/>
+  <text x="360" y="21" text-anchor="middle" font-size="12" fill="#8b949e">bash</text>
+
+  <g font-size="13" fill="#c9d1d9" xml:space="preserve" style="white-space:pre">
+    <text x="20" y="58" xml:space="preserve" style="white-space:pre"><tspan fill="#7ee787">$</tspan> python3 opgg_pubg.py jeonghong1991 --min-games 5</text>
+
+    <text x="20" y="86" fill="#8b949e" xml:space="preserve" style="white-space:pre">Resolving userId for jeonghong1991 ...</text>
+    <text x="20" y="104" fill="#8b949e" xml:space="preserve" style="white-space:pre">&#160;&#160;userId=67f10bcbeec6f31bd24bb5d3</text>
+    <text x="20" y="122" fill="#8b949e" xml:space="preserve" style="white-space:pre">Fetching match list ...</text>
+    <text x="20" y="140" fill="#8b949e" xml:space="preserve" style="white-space:pre">&#160;&#160;893 matches</text>
+    <text x="20" y="158" fill="#8b949e" xml:space="preserve" style="white-space:pre">Fetching teammates ...</text>
+    <text x="20" y="176" fill="#8b949e" xml:space="preserve" style="white-space:pre">&#160;&#160;teammates: 893/893</text>
+
+    <text x="20" y="204" xml:space="preserve" style="white-space:pre">Top teammates for jeonghong1991 (&gt;= 5 shared games):</text>
+
+    <text x="20" y="230" fill="#79c0ff" xml:space="preserve" style="white-space:pre">name&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;games&#160;&#160;&#160;win%&#160;&#160;top10%&#160;avgPlace&#160;avgKills&#160;&#160;avgDmg</text>
+    <text x="20" y="246" fill="#30363d" xml:space="preserve" style="white-space:pre">---------------------------------------------------------------</text>
+    <text x="20" y="266" fill="#e3b341" xml:space="preserve" style="white-space:pre">OXAHA_BCC&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;7&#160;&#160;&#160;28.6&#160;&#160;&#160;&#160;71.4&#160;&#160;&#160;&#160;&#160;9.71&#160;&#160;&#160;&#160;1.57&#160;&#160;&#160;201.9</text>
+    <text x="20" y="284" xml:space="preserve" style="white-space:pre">MerciCorgi&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;23&#160;&#160;&#160;&#160;8.7&#160;&#160;&#160;56.5&#160;&#160;&#160;10.87&#160;&#160;&#160;&#160;&#160;1.0&#160;&#160;&#160;173.7</text>
+    <text x="20" y="302" xml:space="preserve" style="white-space:pre">lol_HS_lol&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;115&#160;&#160;&#160;&#160;8.7&#160;&#160;&#160;53.9&#160;&#160;&#160;10.96&#160;&#160;&#160;&#160;1.19&#160;&#160;&#160;188.8</text>
+    <text x="20" y="320" xml:space="preserve" style="white-space:pre">Soodal-2&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;129&#160;&#160;&#160;&#160;8.5&#160;&#160;&#160;46.5&#160;&#160;&#160;12.16&#160;&#160;&#160;&#160;1.43&#160;&#160;&#160;214.3</text>
+    <text x="20" y="338" xml:space="preserve" style="white-space:pre">unknownPlayer495&#160;&#160;&#160;&#160;&#160;&#160;&#160;319&#160;&#160;&#160;&#160;7.8&#160;&#160;&#160;40.8&#160;&#160;&#160;13.29&#160;&#160;&#160;&#160;1.09&#160;&#160;&#160;171.4</text>
+
+    <text x="20" y="368" fill="#7ee787" xml:space="preserve" style="white-space:pre">Best teammate by win rate: OXAHA_BCC</text>
+    <text x="20" y="386" fill="#7ee787" xml:space="preserve" style="white-space:pre">(28.6% wins over 7 games, avg place 9.71).</text>
+
+    <text x="20" y="416" fill="#8b949e" xml:space="preserve" style="white-space:pre">Saved: jeonghong1991_matches.json, jeonghong1991_teammates.csv</text>
+  </g>
+</svg>

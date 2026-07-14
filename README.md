@@ -65,6 +65,10 @@ python3 skills/pubg-opgg-stats/scripts/opgg_pubg.py <nickname> --since 2026-06-1
 Outputs `<nickname>_matches.json` and `<nickname>_teammates.csv`, plus a ranked
 teammate table printed to the console.
 
+### Example output
+
+![Example terminal output of opgg_pubg.py ranking a player's teammates by win rate](assets/example-output.svg)
+
 ## Repository layout
 
 ```
