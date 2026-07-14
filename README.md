@@ -1,8 +1,9 @@
-# PUBG op.gg Stats — Claude Code plugin
+# PUBG op.gg Stats — Claude plugin / skill
 
-A Claude Code / Claude Cowork plugin that scrapes a PUBG player's match history
-from op.gg (via its internal JSON API) and ranks their teammates by win rate,
-average placement, kills, and damage.
+A Claude Code / Claude Cowork plugin (also installable as a custom Agent
+Skill in Claude Desktop / claude.ai) that scrapes a PUBG player's match
+history from op.gg (via its internal JSON API) and ranks their teammates by
+win rate, average placement, kills, and damage.
 
 - **Browser-less**: uses plain HTTP, no browser and no cookies.
 - **Zero dependencies**: Python 3.8+ standard library only.
@@ -21,6 +22,31 @@ Update later with:
 ```bash
 /plugin marketplace update pubg-opgg-marketplace
 ```
+
+### Claude Desktop / claude.ai
+
+`/plugin marketplace` is Claude Code-only. Claude Desktop and claude.ai support
+the same skill as a **custom Agent Skill** upload instead:
+
+1. Go to **Settings → Capabilities** and enable **"Code execution and file
+   creation"** (required for any custom skill).
+2. Download this repo, then zip just the skill folder — it must contain
+   `SKILL.md` at the root of the zip:
+   ```bash
+   cd plugins/pubg-opgg-stats/skills
+   zip -r pubg-opgg-stats.zip pubg-opgg-stats
+   ```
+3. Go to **Customize → Skills → "+" → Create skill → Upload a skill**, and
+   upload `pubg-opgg-stats.zip`.
+4. Ask Claude things like "analyze `<nickname>`'s op.gg stats" as usual.
+
+**Caveat:** Claude Desktop/claude.ai's code execution sandbox has no outbound
+internet access, so the bundled script's live HTTP calls to op.gg can't run
+there directly. Claude will instead need to use its own web-fetch capability
+against the endpoints documented in `SKILL.md` ("How it works") to pull the
+JSON, then run the aggregation logic in code execution on that data — slower
+and less automatic than running the script with `python3` somewhere that has
+real network access (Claude Code, Claude Cowork, or a plain terminal).
 
 ## Use
 
